@@ -7,13 +7,16 @@
 	"name": "migration-cf",
 	"main": "src/index.ts",
 	"compatibility_date": "2025-08-16",
-	"assets": {
-		"binding": "ASSETS",
-		"directory": "./public"
-	},
 	"observability": {
 		"enabled": true
-	}
+	},
+	"d1_databases": [
+		{
+		"binding": "DB",
+		"database_name": "migration-db",
+		"database_id": "f12d52b1-a0a3-4b85-afa5-0220e129c9fc"
+		}
+	]
 	/**
 	 * Smart Placement
 	 * Docs: https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement

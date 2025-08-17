@@ -1,0 +1,26 @@
+POST https://migration-cf.entrebug.workers.dev/user
+Content-Type: application/json
+
+{
+    "name": "JOE",
+    "age": 12,
+    "cellphone": "999999"
+}
+
+###
+GET https://migration-cf.entrebug.workers.dev/user
+
+
+###
+PATCH  https://migration-cf.entrebug.workers.dev/user/1
+Content-Type: application/json
+
+{
+    "name": "LUIS",
+    "age": 17,
+    "cellphone": "999999"
+}
+
+
+###
+DELETE  https://migration-cf.entrebug.workers.dev/user/1

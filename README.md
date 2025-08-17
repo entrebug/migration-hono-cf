@@ -19,3 +19,9 @@ Pass the `CloudflareBindings` as generics when instantiation `Hono`:
 // src/index.ts
 const app = new Hono<{ Bindings: CloudflareBindings }>()
 ```
+
+```txt
+npx wrangler delete 
+
+npx wrangler d1 delete migration-db
+```
